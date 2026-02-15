@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard - Marti Falcon{% endblock %}
+
+{% block content %}
+<div class="admin-header">
+    <h1>Dashboard</h1>
+    <a href="{{ url_for('admin_new_post') }}" class="btn btn-primary">New Post</a>
+</div>
+
+{% if posts %}
+    <div class="admin-posts">
+        {% for post in posts %}
+        <div class="admin-post-row">
+            <div class="admin-post-info">
+                <strong>{{ post.title }}</strong>
+                <time>{{ post.created_at.strftime('%B %d, %Y') }}</time>
+            </div>
+            <div class="admin-post-actions">
+                <a href="{{ url_for('admin_edit_post', id=post.id) }}" class="btn btn-small">Edit</a>
+                <form method="POST" action="{{ url_for('admin_delete_post', id=post.id) }}" style="display:inline;">
+                    <button type="submit" class="btn btn-small btn-danger" onclick="return confirm('Are you sure you want to delete this post?')">Delete</button>
+                </form>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+{% else %}
+    <p class="empty-state">No posts yet. Create your first one!</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #1e1e1e;
+    color: rgba(255, 255, 255, 0.85);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+a {
+    color: #22c55e;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+/* --- Header --- */
+
+.site-header {
+    background: #161616;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px 0;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.site-name:hover {
+    text-decoration: none;
+}
+
+nav a {
+    color: rgba(255, 255, 255, 0.6);
+    margin-left: 24px;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* --- Main content --- */
+
+main {
+    flex: 1;
+    padding: 40px 20px;
+}
+
+.page-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 32px;
+}
+
+/* --- Post cards (homepage) --- */
+
+.post-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.post-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 24px;
+    transition: border-color 0.2s;
+}
+
+.post-card:hover {
+    border-color: rgba(34, 197, 94, 0.3);
+}
+
+.post-card h2 {
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 6px;
+}
+
+.post-card h2 a {
+    color: #fff;
+}
+
+.post-card h2 a:hover {
+    color: #22c55e;
+    text-decoration: none;
+}
+
+.post-card a h2 {
+    color: #fff;
+}
+
+.post-card a:hover h2 {
+    color: #22c55e;
+}
+
+.post-card a:hover {
+    text-decoration: none;
+}
+
+.post-card time {
+    display: block;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.post-card p {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.read-more {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* --- Single post --- */
+
+.post-full h1 {
+    font-size: 36px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.post-full time {
+    display: block;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.post-content {
+    line-height: 1.8;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 40px;
+}
+
+.post-content h2,
+.post-content h3 {
+    color: #fff;
+    margin: 24px 0 12px;
+}
+
+.post-content p {
+    margin-bottom: 16px;
+}
+
+.post-content code {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.post-content pre {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin-bottom: 16px;
+}
+
+.post-content blockquote {
+    border-left: 3px solid #22c55e;
+    padding-left: 16px;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 16px 0;
+}
+
+.back-link {
+    font-size: 14px;
+}
+
+/* --- Flash messages --- */
+
+.flash-messages {
+    margin-bottom: 24px;
+}
+
+.flash {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.flash.error {
+    background: rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.flash.success {
+    background: rgba(34, 197, 94, 0.2);
+    color: #86efac;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+/* --- Forms --- */
+
+.auth-form,
+.admin-form {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.auth-form h1,
+.admin-form h1 {
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    font-family: inherit;
+    transition: border-color 0.2s;
+    outline: none;
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #22c55e;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+/* --- Buttons --- */
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+    transition: opacity 0.2s;
+    text-decoration: none;
+}
+
+.btn:hover {
+    opacity: 0.85;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: #22c55e;
+    color: #fff;
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-danger {
+    background: rgba(239, 68, 68, 0.8);
+    color: #fff;
+}
+
+.btn-small {
+    padding: 6px 14px;
+    font-size: 13px;
+}
+
+/* --- Admin dashboard --- */
+
+.admin-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.admin-header h1 {
+    font-size: 28px;
+    color: #fff;
+}
+
+.admin-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-post-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 16px 20px;
+}
+
+.admin-post-info strong {
+    display: block;
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+.admin-post-info time {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 13px;
+}
+
+.admin-post-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+/* --- Empty state --- */
+
+.empty-state {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 16px;
+    padding: 60px 0;
+}
+
+/* --- Footer --- */
+
+.site-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.site-footer p {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 13px;
+}
+
+/* --- Responsive --- */
+
+@media (max-width: 600px) {
+    .header-inner {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-left: 16px;
+    }
+
+    nav a:first-child {
+        margin-left: 0;
+    }
+
+    .page-title {
+        font-size: 26px;
+    }
+
+    .post-full h1 {
+        font-size: 28px;
+    }
+
+    .admin-post-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }} - Marti Falcon{% endblock %}
+
+{% block content %}
+<article class="post-full">
+    <h1>{{ post.title }}</h1>
+    <time>{{ post.created_at.strftime('%B %d, %Y') }}</time>
+    <div class="post-content">
+        {{ post.content | safe }}
+    </div>
+    <a href="{{ url_for('index') }}" class="back-link">&larr; Back to blog</a>
+</article>
+{% endblock %}
